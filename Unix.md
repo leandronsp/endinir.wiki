@@ -38,4 +38,8 @@ ls /some/other/directory
 
 #### getting more information about the files
 ls -l
+
+#### all files including hidden files (-a)
+ls -a
+ls -la
 ```
