@@ -1,0 +1,1 @@
+For the purpose of these sessions, it's preferable to using a [UNIX-based](https://en.wikipedia.org/wiki/Unix) operating system, like Linux/Ubuntu (LTS) or OSX (Mac users).
