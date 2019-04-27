@@ -13,3 +13,29 @@ A UNIX architecture is a set of tools that allow users to interact with the unde
 - **Shell**: is a utility tool (program) that processes users requests. Shell interprets the command and calls the program that a user may want. _List of some available shells: Bourne Shell (Bash), z-Shell (zsh), C Shell, Korn Shell, among others._
 - **Commands and utilities**: there are various commands which users can use for daily activities. Some examples: **cp, mv, cat, ls, time**, among around other 250 available commands plus numerous others provided by 3rd-party software, like **git, convert**, etc.
 - **Files and directories**: all UNIX data is organised into files. All files are then organised into directories. These directories are further organized into a tree-like structure called the **filesystem**.
+
+# Some UNIX Commands
+
+Checking the calendar:
+```
+$ cal
+
+     April 2019       
+Su Mo Tu We Th Fr Sa  
+    1  2  3  4  5  6  
+ 7  8  9 10 11 12 13  
+14 15 16 17 18 19 20  
+21 22 23 24 25 26 27  
+28 29 30  
+```
+Listing directories and files:
+```
+# in the current directory
+ls
+
+# of if you want to list dirs/files of a specific directory
+ls /some/other/directory
+
+# getting more information about the files
+ls -l
+```
