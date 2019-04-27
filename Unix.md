@@ -98,7 +98,7 @@ Copying files:
 $ cp hello.txt hello-copy.txt
 $ cat hello-copy.txt
 ```
-Renaming files (moving):
+Renaming/Moving files:
 ```
 $ mv hello-copy.txt hello-world.txt
 $ cat hello-world.txt
