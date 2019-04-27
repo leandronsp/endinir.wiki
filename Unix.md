@@ -117,6 +117,7 @@ Creating directories:
 $ mkdir code
 ```
 Removing directories (make sure it's empty):
+```
 $ rmdir code
 ```
 Changing directories:
