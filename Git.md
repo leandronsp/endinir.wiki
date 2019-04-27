@@ -44,3 +44,21 @@ Check the Git settings and make sure it's using your Github username/email:
 cat ~/.gitconfig
 ```
 3. Follow the steps at [Connecting to Github using SSH](https://help.github.com/en/articles/connecting-to-github-with-ssh)
+
+# Cloning a Git repository
+At the repository root page, find the SSH link, for instance: 
+
+![find the SSH link](https://github.com/leandronsp/endinir/blob/master/screenshots/git-clone-github.png)
+
+Then in your terminal:
+```
+git clone <paste-your-ssh-link-here>
+```
+Go to your repository:
+```
+cd your-repository-name
+```
+*WARNING: Keep in mind that the repository will be cloned into your current directory, so optionally you can go to your desired directory using the `cd` command or tell git to clone to another location:
+```
+git clone <your-repository-ssh-link> ~/path/to/your/projects
+```
