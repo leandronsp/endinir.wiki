@@ -112,7 +112,23 @@ Deleting files:
 ```
 $ rm hello-world.txt
 ```
+Creating directories:
+```
+$ mkdir code
+```
+Removing directories (make sure it's empty):
+$ rmdir code
+```
+Changing directories:
+```
+$ cd code
+$ pwd
 
-
-
-
+#### go back to the previous place
+$ cd ../
+$ pwd
+```
+Renaming directories:
+```
+$ mv olddir newdir
+```
