@@ -58,7 +58,7 @@ Go to your repository:
 ```
 cd your-repository-name
 ```
-*WARNING: Keep in mind that the repository will be cloned into your current directory, so optionally you can go to your desired directory using the `cd` command or tell git to clone to another location:
+*WARNING*: Keep in mind that the repository will be cloned into your current directory, so optionally you can go to your desired directory using the `cd` command or tell git to clone to another location:
 ```
 git clone <your-repository-ssh-link> ~/path/to/your/projects
 ```
