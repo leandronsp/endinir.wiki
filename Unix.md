@@ -43,3 +43,36 @@ ls -l
 ls -a
 ls -la
 ```
+### UNIX file structure
+
+Everything on your computer starts at `/`, the "root" partition. 
+```
+cd /
+ls -l
+```
+All the directories and files are under the root `/`. 
+```
+/bin/
+/etc/
+/usr/
+/lib/
+/sys/
+/home/
+```
+Users are located under `/home/`, so if your user is called "test" for instance, the path is:
+```
+/home/test
+```
+Some ways to go to your user directory:
+```
+cd /home/test
+
+# the same as cd /home/test
+cd ~
+
+# the same as cd ~
+cd
+```
+So keep in mind that almost everything you create will be placed under your user directory.
+
+**_DO NOT PLACE FILES OR DIRECTORIES UNDER `/` UNLESS IT'S REQUIRED FOR SOME ROOT INSTALLATION_**
