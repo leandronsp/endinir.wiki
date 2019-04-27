@@ -65,7 +65,7 @@ So keep in mind that almost everything you create will be placed under your user
 
 **_DO NOT PLACE FILES OR DIRECTORIES UNDER `/` UNLESS IT'S REQUIRED FOR SOME ROOT INSTALLATION_**
 
-# More UNIX Commands
+# More UNIX basic commands
 
 Showing the absolute path to your current directory:
 ```
