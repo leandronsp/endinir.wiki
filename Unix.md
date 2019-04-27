@@ -30,12 +30,12 @@ Su Mo Tu We Th Fr Sa
 ```
 Listing directories and files:
 ```
-# in the current directory
+#### in the current directory
 ls
 
-# of if you want to list dirs/files of a specific directory
+#### of if you want to list dirs/files of a specific directory
 ls /some/other/directory
 
-# getting more information about the files
+#### getting more information about the files
 ls -l
 ```
