@@ -67,6 +67,11 @@ So keep in mind that almost everything you create will be placed under your user
 
 # More UNIX Commands
 
+Showing the absolute path to your current directory:
+```
+$ pwd
+```
+
 Checking the calendar:
 ```
 $ cal
