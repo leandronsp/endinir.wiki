@@ -16,7 +16,7 @@ A UNIX architecture is a set of tools that allow users to interact with the unde
 
 # Basic UNIX Commands
 
-Print "Hello World" in the console:
+Printing "Hello World" in the console:
 ```
 echo "Hello World"
 ```
