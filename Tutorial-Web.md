@@ -48,4 +48,27 @@ A Browser is a program which basically interprets and executes pages containing:
 
 2. Run `open tutorial-css.html` to open in the browser
 
+### A simple HTML with CSS and JS
+
+1. Create a file named `tutorial-css-js.html`:
+```
+<html>
+    <style>
+        h1 {
+            color: red;
+        }
+    </style>
+
+    <body>
+        <h1>Hello World</h1>
+    </body>
+
+    <script>                      
+        alert("Hi from Javascript!")
+    </script>                     
+</html>
+```
+
+2. Run `open tutorial-css-js.html` to open in the browser
+
 For more examples in this tutorial, please check out [this page](https://github.com/leandronsp/endinir/tree/master/programming/web)
