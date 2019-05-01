@@ -6,5 +6,6 @@ For the purpose of these sessions, it's preferable to using a [UNIX-based](https
 4. [Before going to programming languages](https://github.com/leandronsp/endinir/wiki/Before-going-to-programming-languages)
 5. [Tutorial programming Assembly](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Assembly)
 6. [Tutorial programming C](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-C)
-7. [Tutorial programming Python](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Python)
-8. [Tutorial programming Ruby](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Ruby)
+7. [Tutorial programming Java](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Java)
+8. [Tutorial programming Python](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Python)
+9. [Tutorial programming Ruby](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Ruby)
