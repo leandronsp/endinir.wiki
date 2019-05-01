@@ -62,6 +62,28 @@ The example of decrementing register `B` in Assembly would be as follows:
 DEC B
 ```
 
+### How to create a new programming language?
+
+Let's say you want to create your own programming language called "Fompila".
+
+First, you have to create your own abstract syntax rules defining the "convention" of your programming language. Then you create a file named `tutorial.fompila` and put inside it any code using your fancy "Fompila" programming language.
+
+Also you have to write a "program", which reads your file `tutorial.fompila`, "parses" its content and execute the final code, which has to be converted into machine code. You can write this "program" using any of your preferred programming languages, from low-level languages like Assembly or C, or high-level languages like Python, Ruby or Java.
+
+Such a program is called "Compiler". Once you have your "compiler" created, you can execute it against your file containing "Fompila" code. For instance, the name you give for your compiler is "Fompiler". Steps to see your fancy programming language working. _(all these examples are just for didactic purpose)_
+
+Install your compiler in your machine:
+```
+apt-get install fompiler
+```
+Run your fancy program:
+```
+fompiler --execute tutorial.fompila
+```
+So your `fompila` program will be executed and will may see something on the screen!
+ 
+### Assembly compiler (Assembler)
+
 Today there are many "assembler" compilers, but the first Assembler compiler was written in 1947 and the very first version was written using machine (numeric) code.
 
 [<< Back](https://github.com/leandronsp/endinir/wiki)
