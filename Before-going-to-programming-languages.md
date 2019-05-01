@@ -15,7 +15,7 @@ Principal components of a CPU include:
 
 A CPU is contained in an integrated circuit, full of transistors using silicon as a semiconductor. So how can we tell the CPU a set of instructions to execute?
 
-Registers.
+Registers are the answer.
 
 ### Registers
 
