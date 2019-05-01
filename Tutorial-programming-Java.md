@@ -8,7 +8,7 @@ Hello World in Java programming language.
 
 ### Running
 
-1. Create a file named `tutorial.java` and put this content inside it:
+1. Create a file named `Tutorial.java` (must be in `CamelCase`) and put this content inside it:
 ```
 public class Tutorial {                              
     public static void main(String[] args) {         
