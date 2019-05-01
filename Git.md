@@ -1,4 +1,4 @@
-[<< Back](https://github.com/leandronsp/endinir/wiki/Getting-Started)
+[<< Back](https://github.com/leandronsp/endinir/wiki)
 
 # What is Git?
 Git is a tool which allows developers to share files on distributed machines. 
@@ -65,4 +65,4 @@ cd your-repository-name
 git clone <your-repository-ssh-link> ~/path/to/your/projects
 ```
 
-[<< Back](https://github.com/leandronsp/endinir/wiki/Getting-Started)
+[<< Back](https://github.com/leandronsp/endinir/wiki)
