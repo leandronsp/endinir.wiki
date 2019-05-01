@@ -1,4 +1,4 @@
-[<< Back](https://github.com/leandronsp/endinir/wiki/Getting-Started)
+[<< Back](https://github.com/leandronsp/endinir/wiki)
 
 # What is a CPU?
 
@@ -57,4 +57,4 @@ And that's where programming languages start to appear.
 
 Some computer engineers decide to write a program that converts a bunch of mnemonic codes into machine codes. What's the program called? **Assembler**. They then gave a name to this "programming language", called **Assembly**.
 
-[<< Back](https://github.com/leandronsp/endinir/wiki/Getting-Started)
+[<< Back](https://github.com/leandronsp/endinir/wiki)
