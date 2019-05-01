@@ -4,7 +4,7 @@
 
 # Tutorial Assembly
 
-Hello World in Assembly in different platforms. You can also checkout the code [here](https://github.com/leandronsp/endinir/tree/master/programming/assembly)
+Hello World in Assembly in different platforms. You can also checkout the code [here](https://github.com/leandronsp/endinir/tree/master/programming/assembly).
 
 ## Ubuntu 16.04 LTS
 
