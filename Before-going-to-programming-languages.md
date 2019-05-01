@@ -55,7 +55,7 @@ And that's where programming languages start to appear.
 
 ### The "first" programming language
 
-Some computer engineers decide to write a program that converts a bunch of mnemonic codes into machine codes. What's the program called? **Assembler**. They then gave a name to this "programming language", called **Assembly**.
+Some computer engineers decided to write a program that converts a bunch of mnemonic codes into machine codes. What's the program called? **Assembler**. They then gave a name to this "programming language", called **Assembly**.
 
 The example of decrementing register `B` in Assembly would be as follows:
 ```
