@@ -12,6 +12,8 @@ Hello World in Assembly in different platforms.
 
 * Install NASM, the Netwide Assembler (`brew install nasm`)
 
+### Running
+
 1. Create a file named `tutorial.asm` and put this content inside it:
 ```
 ; Hello My Friend in assembly for mac
