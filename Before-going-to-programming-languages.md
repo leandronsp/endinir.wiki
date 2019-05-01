@@ -86,7 +86,7 @@ Run your fancy program:
 ```
 fompiler --execute tutorial.fompila
 ```
-So your `fompila` program will be executed and will may see `Hello world` on the screen!
+So your `fompila` program will be executed and you may see `Hello world` on the screen!
  
 ### Assembly compiler (Assembler)
 
