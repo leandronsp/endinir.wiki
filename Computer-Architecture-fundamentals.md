@@ -1,4 +1,4 @@
-[<< Back](https://github.com/leandronsp/endinir/wiki/Getting-Started)
+[<< Back](https://github.com/leandronsp/endinir/wiki)
 
 Briefly speaking, a [computer architecture](https://www.learnpick.in/questions/details/6360/briefly-explain-the-basic-architecture-of-a-computer) is composed by:
 
@@ -6,4 +6,4 @@ Briefly speaking, a [computer architecture](https://www.learnpick.in/questions/d
 - Working memory, for storing CPU working data and instructions to be executed. Also called "RAM Memory"
 - Input/Output (I/O) interfaces, used for communication between the CPU and other devices, such as keyboards, mouses, monitor screens, printers, networking cards and storage disks (HD, SSD).
 
-[<< Back](https://github.com/leandronsp/endinir/wiki/Getting-Started)
+[<< Back](https://github.com/leandronsp/endinir/wiki)
