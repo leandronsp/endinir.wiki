@@ -9,5 +9,5 @@ For the purpose of these sessions, it's preferable to using a [UNIX-based](https
 7. [Tutorial programming Java](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Java)
 8. [Tutorial programming Python](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Python)
 9. [Tutorial programming Ruby](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Ruby)
-10. [Tutorial programming Javascript]()
+10. [Tutorial programming Javascript](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Javascript)
 11. [Tutorial Web](https://github.com/leandronsp/endinir/wiki/Tutorial-Web)
