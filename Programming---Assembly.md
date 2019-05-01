@@ -1,0 +1,1 @@
+[Read this](https://github.com/leandronsp/endinir/wiki/Before-going-to-programming-languages) first before going to programming languages. 
