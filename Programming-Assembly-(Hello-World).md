@@ -10,7 +10,8 @@ Hello World in Assembly in different platforms.
 
 ### Requirements
 
-* Install NASM, the Netwide Assembler (`brew install nasm`)
+* `nasm`, the Netwide Assembler (`brew install nasm`)
+* `ld`, the GNU Linker that creates an executable file for UNIX systems (OSX already has it installed)
 
 ### Running
 
@@ -53,8 +54,8 @@ msg     db      "hello world, engineer!",0xa     ;our dear string
 len     equ     $ - msg                 ;length of our dear string
 ```
 
-2. Run `nasm -f macho tutorial.asm`
-3. Run `ld -e _start -o tutorial tutorial.o`
-4. Run `./tutorial (it should print "hello world, engineer!" on the screen)`
+2. Run `nasm -f macho tutorial.asm`. It will create the `tutorial.o` file, which is the Assembler object file
+3. Run `ld -lSystem -e _start -o tutorial tutorial.o`. It will create an executable file named `tutorial`
+4. Run the executable file `./tutorial (it should print "hello world, engineer!" on the screen)`
 
 [<< Back](https://github.com/leandronsp/endinir/wiki)
