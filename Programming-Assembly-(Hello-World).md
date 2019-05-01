@@ -43,12 +43,12 @@ _start:                         ;tell linker entry point
                              ;there's no need to clean stack
 section .data
 
-msg     db      "hello world",0xa     ;our dear string
+msg     db      "hello world, engineer!",0xa     ;our dear string
 len     equ     $ - msg                 ;length of our dear string
 ```
 
 2. Run `nasm -f macho tutorial.asm`
 3. Run `ld -e _start -o tutorial tutorial.o`
-4. Run `./tutorial (it should print on the screen)`
+4. Run `./tutorial (it should print "hello world, engineer!" on the screen)`
 
 [<< Back](https://github.com/leandronsp/endinir/wiki)
