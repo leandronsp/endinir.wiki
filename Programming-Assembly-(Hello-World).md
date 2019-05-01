@@ -6,13 +6,17 @@
 
 Hello World in Assembly in different platforms.
 	
-### OSX Mojave 10.14.2
+## OSX Mojave 10.14.2
+
+### Requirements
+
+* Install NASM, the Netwide Assembler (`brew install nasm`)
 
 1. Create a file named `tutorial.asm` and put this content inside it:
 ```
 ; Hello My Friend in assembly for mac
-; nasm -f macho hello.asm
-; ld -e _start -o hello hello.o
+; nasm -f macho tutorial.asm
+; ld -e _start -o tutorial tutorial.o
 ;
 section     .text
  global _start                       ;must be declared for linker (ld)
