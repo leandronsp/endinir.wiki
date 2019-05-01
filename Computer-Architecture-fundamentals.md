@@ -4,6 +4,6 @@ Briefly speaking, a [computer architecture](https://www.learnpick.in/questions/d
 
 - a CPU (Central Processing Unit), which includes the arithmetic logic unit, graphic processing and other unit controls
 - Working memory, for storing CPU working data and instructions to be executed. Also called "RAM Memory"
-- Input/Output (I/O) interfaces, used for communication between the CPU and other devices, such as keyboards, mouses, monitor screens, printers and the storage disks (HD, SSD).
+- Input/Output (I/O) interfaces, used for communication between the CPU and other devices, such as keyboards, mouses, monitor screens, printers, networking cards and storage disks (HD, SSD).
 
 [<< Back](https://github.com/leandronsp/endinir/wiki/Getting-Started)
