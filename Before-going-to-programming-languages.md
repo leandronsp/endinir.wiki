@@ -66,8 +66,14 @@ DEC B
 
 Let's say you want to create your own programming language called "Fompila".
 
-First, you have to create your own abstract syntax rules defining the "convention" of your programming language. Then you create a file named `tutorial.fompila` and put inside it any code using your fancy "Fompila" programming language.
+First, you have to create your own abstract syntax rules defining the "convention" of your programming language. Then you create a file named `tutorial.fompila` and put inside it any code using your fancy "Fompila" programming language:
+```
+# tutorial.fompila
 
+(start)
+print_on_screen("Hello world");
+(end)
+```
 Also you have to write a "program", which reads your file `tutorial.fompila`, "parses" its content and execute the final code, which has to be converted into machine code. You can write this "program" using any of your preferred programming languages, from low-level languages like Assembly or C, or high-level languages like Python, Ruby or Java.
 
 Such a program is called "Compiler". Once you have your "compiler" created, you can execute it against your file containing "Fompila" code. For instance, the name you give for your compiler is "Fompiler". Steps to see your fancy programming language working. _(all these examples are just for didactic purpose)_
@@ -80,7 +86,7 @@ Run your fancy program:
 ```
 fompiler --execute tutorial.fompila
 ```
-So your `fompila` program will be executed and will may see something on the screen!
+So your `fompila` program will be executed and will may see `Hello world` on the screen!
  
 ### Assembly compiler (Assembler)
 
