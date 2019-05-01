@@ -62,4 +62,6 @@ The example of decrementing register `B` in Assembly would be as follows:
 DEC B
 ```
 
+Today there are many "assembler" compilers, but the first Assembler compiler was written in 1947 and the very first version was written using machine (numeric) code.
+
 [<< Back](https://github.com/leandronsp/endinir/wiki)
