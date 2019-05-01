@@ -3,3 +3,4 @@ For the purpose of these sessions, it's preferable to using a [UNIX-based](https
 1. [Computer Architecture fundamentals](https://github.com/leandronsp/endinir/wiki/Computer-Architecture-fundamentals)
 2. [UNIX](https://github.com/leandronsp/endinir/wiki/Unix)
 3. [Git](https://github.com/leandronsp/endinir/wiki/Git)
+4. [Before going to programming languages](https://github.com/leandronsp/endinir/wiki/Before-going-to-programming-languages)
