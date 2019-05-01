@@ -16,7 +16,7 @@ A Browser is a program which basically interprets and executes pages containing:
 
 * a Web Browser (Chrome, Firefox, Safari, Edge)
 
-### A simple HTML content without CSS and Javascript
+### A simple HTML content
 
 1. Create a file named `tutorial.html`:
 ```
