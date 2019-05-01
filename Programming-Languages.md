@@ -23,8 +23,38 @@ A register is a quickly available location to a CPU.
 
 It's basically a hardware function, used for helping the ALU in performing arithmetic operations but also for storing some data that can be loaded by the CPU control unit. Registers are loaded on top of the main memory when the computer boots up.
 
-Registers are normally measured by the number of bits they can hold, for example, an "8-bit register", "32-bit register" or a "64-bit register" or even more.
+Registers are normally measured by the number of bits they can hold, for example, an "8-bit register", "32-bit register" or a "64-bit register" or even more. Different types of registers define the "CPU Architecture".
 
+### Architectures
 
+Some of the main known CPU architectures:
+
+- x86, used on Intel processor for PC's. Former x86 CPU's used "16-bit registers", then "32-bit registers" later.
+- x64, an extension of x86 but using "64-bit registers"
+
+### Machine code
+
+In order to use the registers, we can use "Machine code" which are numeric codes (0 and 1). 
+
+For example, decrementing the register `B`:
+```
+00000101
+```
+Sounds weird? What about programming using numeric codes? No way! How to overcome that? 
+Using "Mnemonic codes" instead.
+
+### Mnemonic code
+
+Mnemonic codes are easier to read and understand, because they can use letters and numbers as well. The above example (decrementing register B) could be written using a more readable instruction, like:
+```
+DECREMENT B
+```
+Much better, uh?
+
+And that's where programming languages start to appear. 
+
+### The "first" programming language
+
+Some computer engineers decide to write a program that converts a bunch of mnemonic codes into machine codes. What's the program called? **Assembler**. They then gave a name to this "programming language", called **Assembly**.
 
 [<< Back](https://github.com/leandronsp/endinir/wiki/Getting-Started)
