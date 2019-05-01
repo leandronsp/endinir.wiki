@@ -7,3 +7,4 @@ For the purpose of these sessions, it's preferable to using a [UNIX-based](https
 5. [Tutorial programming Assembly](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Assembly)
 6. [Tutorial programming C](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-C)
 7. [Tutorial programming Python](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Python)
+8. [Tutorial programming Ruby](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Ruby)
