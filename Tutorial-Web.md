@@ -9,3 +9,43 @@ A Browser is a program which basically interprets and executes pages containing:
 * HTML, a markup language used to organise content statically inside the page
 * CSS, a style sheet language that defines "styling" to the HTML content
 * Javascript, a programming language which can be used optionally to apply some "logic" and "dynamism" to the HTML content
+
+# Tutorial Web
+
+### Requirements
+
+* a Web Browser (Chrome, Firefox, Safari, Edge)
+
+### A simple HTML content without CSS and Javascript
+
+1. Create a file named `tutorial.html`:
+```
+<html>
+    <body>
+        <h1>Hello World</h1>
+    </body>
+</html>
+```
+
+2. Run `open tutorial.html` to open in the browser
+
+### A simple HTML with CSS
+
+1. Create a file named `tutorial-css.html`:
+```
+<html>
+    <style>
+        h1 {
+            color: red;
+        }
+    </style>
+
+    <body>
+        <h1>Hello World</h1>
+    </body>
+</html>
+```
+
+2. Run `open tutorial-css.html` to open in the browser
+
+For more examples in this tutorial, please check out [this page](https://github.com/leandronsp/endinir/tree/master/programming/web)
