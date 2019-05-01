@@ -140,4 +140,9 @@ Renaming directories:
 $ mv olddir newdir
 ```
 
+### UNIX comes with a text editor (VI)
+```
+vi test.txt
+```
+
 [<< Back](https://github.com/leandronsp/endinir/wiki)
