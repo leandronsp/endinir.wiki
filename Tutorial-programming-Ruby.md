@@ -1,7 +1,8 @@
 # What's Ruby?
 
 Ruby is a programming language created for general purpose. The first Ruby compiler (interpreter) was called `MRI`. Currently, the official implementation for the Ruby interpreter is called `YARV`
-# Tutorial Python
+
+# Tutorial Ruby
 
 Hello World in Ruby programming language.
 
