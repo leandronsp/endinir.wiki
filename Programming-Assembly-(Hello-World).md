@@ -6,7 +6,7 @@
 
 Hello World in Assembly in different platforms.
 	
-## OSX Mojave 10.14.2
+### OSX Mojave 10.14.2
 
 1. Create a file named `tutorial.asm` and put this content inside it:
 ```
