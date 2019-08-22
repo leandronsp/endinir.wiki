@@ -57,7 +57,12 @@ end
 # releases the connection                                                  
 socket.close                                                               
 ```
-Run the script and see the message coming to the terminal. 
+Run the script and see the message coming to the terminal. Please not that in the HTTP protocol:
+- the client sends a message asking for the content. This message contains the protocol version and headers which send extra information to the server
+- the server is required to wait the message from the client
+- the server responds using the rules defined on the HTTP protocol
+- server closes the connection with *that* specific client, like in TCP
+- like TCP, HTTP is also stateless
 
 However, we are not seeing the message "bold", because the terminal wasn't made for that purpose. We need some application that is powered by a rendering engine, which will interpret our Hypermedia content. 
 
