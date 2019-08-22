@@ -57,5 +57,10 @@ end
 # releases the connection                                                  
 socket.close                                                               
 ```
-Run the script and see the message coming to the terminal. However, we are not seeing the message "bold", because the terminal wasn't made for that purpose. We need some application that is powered by a rendering engine, which will interpret our Hypermedia content. Such application is called `Web Browser`.
-Open your favourite browser and go to `http://localhost:2000`. Cool, isn't it?
+Run the script and see the message coming to the terminal. 
+
+However, we are not seeing the message "bold", because the terminal wasn't made for that purpose. We need some application that is powered by a rendering engine, which will interpret our Hypermedia content. 
+
+Such application is called `Web Browser`. Open your favourite browser and go to `http://localhost:2000`. 
+
+Cool, isn't it?
