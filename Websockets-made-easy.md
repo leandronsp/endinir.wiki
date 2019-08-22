@@ -35,3 +35,4 @@ So, here our simple tutorial:
    </head>                                                      
  </html>                                                        
 ```
+Now open the HTML file on browser and see the frames (messages) coming in the network tab.
