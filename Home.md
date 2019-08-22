@@ -13,3 +13,4 @@ For the purpose of these sessions, it's preferable to using a [UNIX-based](https
 11. [Welcome to the World Wide Web](https://github.com/leandronsp/endinir/wiki/Welcome-to-the-World-Wide-Web)
 12. [Tutorial programming Javascript](https://github.com/leandronsp/endinir/wiki/Tutorial-programming-Javascript)
 13. [Tutorial Web](https://github.com/leandronsp/endinir/wiki/Tutorial-Web)
+14. [Websockets made easy](https://github.com/leandronsp/endinir/wiki/Websockets-made-easy)
