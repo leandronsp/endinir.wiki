@@ -63,4 +63,4 @@ However, we are not seeing the message "bold", because the terminal wasn't made 
 
 Such application is called `Web Browser`. Open your favourite browser and go to `http://localhost:2000`. 
 
-Cool, isn't it?
+Cool, isn't it? This is Web at its simplest.
